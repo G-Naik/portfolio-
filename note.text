@@ -1,0 +1,83 @@
+export default function About() {
+  return (
+    <div>
+      <h1 className="font-stretch-extra-expanded text-[6.8vh] font-semibold tracking-tighter">
+        About
+      </h1>
+      <section className="flex flex-col md:flex-row items-center justify-center gap-[5vw] md:px-[14vw]">
+        <div className="flex gap-[5vw] items-center">
+          <div className="w-[400px] h-[50%]">
+            <div className="relative rounded-xl overflow-hidden">
+              <img
+                className="w-full h-full object-contain"
+                src="https://i.pinimg.com/736x/ef/b3/33/efb3336227e81364deba89b49a6d24a8.jpg"
+                alt="Ganesh-profile-picture"
+              />
+            </div>
+          </div>
+          <div className="w-[50%] text-center flex gap-[2vh] flex-col">
+            <div>
+              <h1 className="md:text-[48px] text-[6.8vh] font-medium tracking-tighter leading-14">
+                Ganesh Naik L R
+              </h1>
+              <p className="md:text-[24px] font-normal font-stretched-80% ">
+                Web Developer
+              </p>
+            </div>
+            <p
+              className="text-[20px] font-light"
+              style={{
+                letterSpacing: "-.737px",
+              }}
+            >
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              Reiciendis laborum hic, nisi praesentium beatae perferendis
+              placeat, repellat blanditiis rerum aut facere facilis voluptatibus
+              nemo earum asperiores impedit ipsum atque molestias. Lorem ipsum
+              dolor sit amet consectetur adipisicing elit. Nisi rem sed, sit ea,
+              saepe officia eum ab ipsum vel quas provident pariatur omnis
+              veritatis debitis eligendi. Magnam voluptatum quibusdam non.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section className="flex gap-[5vw] md:px-[14vw] py-[2vw]  items-center">
+        <div className="flex gap-[5vw] items-center">
+          <div className="w-[50%] text-center flex gap-[2vw] flex-col">
+            <div>
+              <h2 className="md:text-[26px] font-medium tracking-tighter leading-10">
+                Ballari Institue of Technology Management
+              </h2>
+              <p className="md:text-[18px] font-normal tracking-tighter">
+                Bachelor's of Technology in Electrical and Electronics
+                Engineering
+              </p>
+              <p className="md:text-[18px]">2018 - 2021</p>
+              <div className="flex w-[100%] justify-between flex-wrap gap-8 py-2 text-center">
+                <section>
+                  <p className="text-[18px] tracking-tighter">Overall CGPA</p>
+                  <h3 className="text-[60px] font-bold leading-14">7.82</h3>
+                </section>
+                <section>
+                  <p className="text-[18px] tracking-tighter">
+                    Internships Completed
+                  </p>
+                  <h3 className="text-[60px] font-bold leading-14">01</h3>
+                </section>
+              </div>
+            </div>
+          </div>
+          <div className="w-[400px] h-[50%]">
+            <div className="relative rounded-xl overflow-hidden">
+              <img
+                className="w-full h-full object-contain"
+                src="https://i.pinimg.com/736x/ef/b3/33/efb3336227e81364deba89b49a6d24a8.jpg"
+                alt="Ganesh-profile-picture"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
